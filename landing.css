@@ -1,0 +1,210 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+
+/* Header */
+
+#header {
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+
+    background-color: #111;
+    display: flex;
+    align-items: center;
+    padding: 10px 30px;
+
+}
+
+
+#header-img {
+
+    width: 55px;
+    height: 55px;
+
+}
+
+
+
+#nav-bar {
+
+    margin-left: auto;
+
+    display: flex;
+    gap: 30px;
+
+}
+
+
+
+.nav-link {
+
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+
+
+.nav-link:hover {
+
+    color: #00ffff;
+
+}
+
+
+
+/* Hero */
+
+#hero {
+
+    padding-top: 120px;
+    text-align: center;
+    padding-bottom: 50px;
+
+}
+
+
+
+h1 {
+
+    font-size: 40px;
+
+}
+
+
+
+#email {
+
+    padding: 12px;
+    width: 300px;
+
+}
+
+
+
+#submit {
+
+    padding: 12px 25px;
+    cursor: pointer;
+
+}
+
+
+
+/* Sections */
+
+
+section {
+
+    padding: 50px;
+
+    text-align: center;
+
+}
+
+
+
+.cards {
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+
+.cards div {
+
+    width: 250px;
+    padding: 20px;
+    border: 1px solid #ddd;
+
+}
+
+
+
+#video {
+
+    width: 560px;
+    height: 315px;
+
+}
+
+
+
+.price-box {
+
+    display: inline-block;
+
+    width: 250px;
+
+    margin: 20px;
+
+    padding: 20px;
+
+    border: 2px solid black;
+
+}
+
+
+
+button {
+
+    padding: 10px 20px;
+
+}
+
+
+
+/* Responsive Design */
+
+@media(max-width:700px){
+
+
+#header {
+
+    flex-direction: column;
+    height:auto;
+
+}
+
+
+#nav-bar {
+
+    margin:10px;
+
+    flex-direction:column;
+
+}
+
+
+.cards {
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+#video {
+
+    width:100%;
+
+}
+
+
+}
